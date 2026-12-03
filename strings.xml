@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PixSweep</string>
+    <string name="lock_title">PixSweep is locked</string>
+    <string name="lock_message">Confirm your screen lock to view your photos</string>
+</resources>
